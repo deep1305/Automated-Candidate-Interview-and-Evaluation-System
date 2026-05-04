@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview Simulator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <header class="top-bar">
+            <div>
+                <h1>AI Interview Simulator</h1>
+                <p class="subtitle">Practice interviews with adaptive technical questions and instant evaluation.</p>
+            </div>
+            <span id="connectionStatus" class="status offline">Disconnected</span>
+        </header>
+
+        <section class="control-panel">
+            <label for="jobPosition">Target Role</label>
+            <input id="jobPosition" type="text" value="AI Engineer" placeholder="e.g. ML Engineer">
+            <button id="startBtn" type="button">Start Interview</button>
+            <button id="endBtn" type="button" class="ghost" disabled>End Session</button>
+        </section>
+
+        <section id="chatWindow" class="chat-window" aria-live="polite"></section>
+
+        <form id="candidateForm" class="composer" autocomplete="off">
+            <textarea
+                id="candidateInput"
+                rows="3"
+                placeholder="Wait for your turn..."
+                disabled
+            ></textarea>
+            <button id="sendBtn" type="submit" disabled>Send</button>
+        </form>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

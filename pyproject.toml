@@ -1,0 +1,20 @@
+[project]
+name = "automated-candidate-interview-and-evaluation-system"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "autogen-agentchat==0.5.7",
+    "autogen-core>=0.5.7",
+    "autogen-ext>=0.5.7",
+    "charset-normalizer>=3.4.4",
+    "fastapi>=0.136.1",
+    "jinja2>=3.1.6",
+    "ollama>=0.6.2",
+    "openai>=2.33.0",
+    "pydantic>=2.13.3",
+    "python-dotenv>=1.2.2",
+    "tiktoken>=0.12.0",
+    "uvicorn>=0.46.0",
+    "websockets>=15.0.1",
+]
